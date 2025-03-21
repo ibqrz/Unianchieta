@@ -1,0 +1,40 @@
+4 - Aula 12.02
+
+//Faça um programa que leia 10 numeros dentro de um vetor e mostre o
+//maior e o menor elemento do vetor
+
+#include <stdio.h>
+
+int main() {
+    int contador;
+    int menor = 0;
+    int maior = 0;
+    int vetor[10];
+
+    for(contador = 0; contador < 10; contador++) {
+         printf("Digite um elemento %i do vetor: ", contador);
+         scanf("%i", &vetor[contador]);
+    }
+    
+    maior = vetor[0];
+    menor = maior;
+
+    for(contador = 0; contador < 10; contador++) {
+        if (vetor[contador] > maior) {
+            maior = vetor[contador];
+        }
+        else if (vetor[contador] < menor) {
+            menor = vetor[contador];
+        }
+    }
+    
+    printf("|||| Elementos do Vetor: ||||\n");
+    for(contador = 0; contador < 10; contador++) {
+        printf("%i-", vetor[contador]);
+    }
+    
+    printf("\nMaior: %i", maior);
+    printf("\nMenor: %i", menor);
+    
+    return 0;
+}

@@ -1,0 +1,28 @@
+1. Banco de Dados NOSQL
+
+- SCHEMA => banco de dados relacionais tradicionais: é necessário fazer a modelagem, normalização, refinamentos e construção física das tabelas de dados para depois ser feito  a inserção e manipulação de dados.
+
+- Os bancos de dados relacionais possuem um SCHEMA FORTE, onde é preciso respeitar uma série de regras para fazer a inserção e manipulação de dados, exemplo: tipo do dado, quantidade de caracteres, campos NULL ou NOT NULL.
+
+- Banco de Dados NOSQL (não relacionais): vários tipos não possuem SCHEMA FORTE ou SCHEMA RÍGIDO, ou seja, não sendo necessário criar primeiramente todo o aparato de estrutura para poder fazer a inserção e manipulação de dados. Isso possui vantagens e desvantagens. 
+
+- BD NOSQL trabalham em Cluster, que são grades quantidade de máquinas interligadas como se fossem uma única.
+
+- Para se fazer a propagação de toda estrutura rígida em todos os nós do cluster, pode demorar muito tempo, não sendo viável para estrutura em cluster.
+
+- BD NOSQL voltado à Documentos (exemplo: MongoBD) trabalham em modo SCHEMALESS.
+
+- BD SCHEMALESS ou SEM SCHEMA, não é preciso fazer toda a criação de tabelas primeiramente. 
+
+- o BD NOSQL permite fazer a inserção de dados sem essa estrutura, sendo necessário estruturar o tipo de dado suportado pelo BD NOSQL e fazer as devidas inserções/manipulações de dados.
+
+- Vantagens SCHEMALESS: flexibilidade, rapidez na inserção de dados, fácil adaptação na captura de dados em pouco tempo.
+
+- Desvantagens SCHEMALESS: dados dependentes da aplicação, pois a consistência deverá ser feita pelo front-end. A alta modificação de estruturas dos dados podem precisar de manutenção em menor tempo.
+
+-
+
+
+
+
+ 

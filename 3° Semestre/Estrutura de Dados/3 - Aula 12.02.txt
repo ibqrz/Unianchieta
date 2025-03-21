@@ -1,0 +1,45 @@
+3 - Aula 12.02
+
+// Faca um programa que preencha um vetor de 20 posicoes com os 10 primeiros impares 
+// e depois com os dez primeiros pares <>
+
+#include <stdio.h>
+
+int main() {
+   int contador;
+   int vetor[20];
+   int numeros=1;
+   
+   for (contador=0;contador<10;contador++) {
+       vetor[contador]=numeros;
+       numeros=numeros+2;
+   }
+
+    numeros=0;
+    for (contador=10;contador<20;contador++) {
+       vetor[contador]=numeros;
+       numeros=numeros+2;
+    }
+
+    printf("\n\n *** Mostrando elementos do vetor ");
+    for (contador=0;contador<20;contador++) {
+        printf("%i-", vetor[contador]);
+    }
+
+    return 0;
+}
+
+    return 0;
+}
+
+
+
+  printf("\n\n *** Mostrando elementos do vetor ");
+ for (contador=0;contador<20;contador++)
+   {
+        printf("%i-", vetor[contador]);
+  }
+
+    
+    return 0;
+}

@@ -1,0 +1,28 @@
+2 - Aula 12.02
+
+// Faça um programa que leia 10 numeros e guarde num vetor,
+// toda vez que a pessoa digitar um numero negativo
+// troque por 0
+
+#include <stdio.h>
+
+int main() {
+    int contador;
+    int vetor[10];
+
+    for(contador = 0; contador < 10; contador++) {
+         printf("Digite um elemento %i do vetor: ", contador);
+         scanf("%i", &vetor[contador]);
+         
+        if (vetor[contador] < 0) {
+            vetor[contador] = 0; 
+        }
+    }
+    
+    printf("|||| Elementos do Vetor: ||||\n");
+    for(contador = 0; contador < 10; contador++) {
+        printf("%i-", vetor[contador]);
+    }
+    
+    return 0;
+}
