@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Napoli Airlines</title>
+    <link rel="stylesheet" href="style.css">  
+</head>
+<body>
+    <header> 
+        <br>
+        <img src="napoli.png" height="400" width="600" alt="Logo Napoli Airlines"><br>
+    </header>
+    <section id="Cadastro"><br><br><br>
+        <h1>Cadastro</h1>
+        <form id="contactForm" action="/submit_form" method="post">
+            <label for="name">Nome</label> 
+            <input type="text" id="name" name="name" placeholder="Nome"> 
+            <label for="street">Rua</label> 
+            <input type="text" id="street" name="street" placeholder="Rua"> 
+            <label for="city">Cidade</label> 
+            <input type="text" name="city" id="city" placeholder="Cidade"> 
+            <label for="state">Estado</label> 
+            <input type="text" id="state" name="state" placeholder="Estado"> 
+            <label for="contry">País</label> 
+            <input list ="contry" placeholder="País"> 
+            <datalist id = "contry">
+                <option value="Argentina">
+                <option value="Austrália">
+                <option value="Bélgica">
+                <option value="Brasil">
+                <option value="Chile">
+                <option value="China">
+                <option value="Coréia">
+                <option value="Equador">
+                <option value="Estado Unidos">
+                <option value="Inglaterra">
+                <option value="Itália">
+                <option value="Japão">
+                <option value="Marrocos">
+                <option value="México">
+                <option value="Noruega">
+                <option value="Peru">
+                <option value="Tailândia">
+                <option value="Venezuela">
+            </datalist>
+            <label for="phone">Telefone</label> 
+            <input type="tel" id="phone" name="phone" placeholder="+00 (00) 00000-0000"> 
+            <label for="email">Email</label> 
+            <input type="email" id="email" name="email" placeholder="Email"> 
+            <label for="password">Senha</label> 
+            <input type="password" id="password" name="password" placeholder="Senha">   
+            <input type="submit" value="Concluído" onclick="validateForm(event)" style="background-color: rgb(95, 25, 36);"> 
+             
+        </form>
+        <br>
+        <hr>
+    </section> 
+    <footer>
+        &copy; 2024 Napoli Airlines. Todos os direitos reservados. 
+    </footer> 
+    <script type="text/javascript">
+        function validateForm(event) {
+            event.preventDefault(); 
+            
+            var name = document.getElementById('name').value;
+            var email = document.getElementById('email').value;
+            var street = document.getElementById('street').value;
+            var city = document.getElementById('city').value;
+            var contry = document.getElementById('contry').value;
+            var state = document.getElementById('state').value;
+            var phone = document.getElementById('phone').value;
+            var password = document.getElementById('password').value;
+            
+            if (name.trim() === '' || email.trim() === '' || street.trim() === '' || city.trim() === '' || state.trim() === '' || contry.trim() === '' || phone.trim() === '' || password.trim() === '') {
+                alert('É necessário que todos os campos estejam preenchidos!');
+                return;
+            }
+            document.getElementById('contactForm').submit();
+        }
+    </script>   
+</body>
+</html>

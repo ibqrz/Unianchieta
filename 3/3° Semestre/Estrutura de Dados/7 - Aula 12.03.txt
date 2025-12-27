@@ -1,0 +1,91 @@
+7 - Aula 12.03
+
+(Cod em C++)
+
+#include <stdio.h>
+#include <stdlib.h>
+#include <string.h>
+
+//Crie um programa em C que permita calcular a idade de três pessoas 
+
+class Pessoa {
+    
+    private:
+        char nome[1000];
+        int idade;
+        int ano;
+        int mes;
+        int dia;
+    
+    public:
+    void getNome(char nom[1000]);
+    void setNome();
+    void getIdade(int anoNasc);
+    void setIdade();
+    void getAnoNasc(int anoNasc);
+    void getMesNasc(int mesNasc);
+    void getDiaNasc(int diaNasc);
+    void setDataNasc();
+};
+
+void Pessoa::getNome(char nom[1000]) {
+    strcpy(nome, nom);
+}
+
+void Pessoa::setNome() {
+    printf("\nNome: %s", nome);
+}
+
+void Pessoa::getIdade(int anoNasc) {
+    idade = 2025 - anoNasc;
+}
+void Pessoa::setIdade() {
+    printf("Idade Atual: %i", idade);
+}
+
+void Pessoa::getAnoNasc(int anoNasc) {
+    ano = anoNasc;
+}
+
+void Pessoa::getMesNasc(int mesNasc) {
+    mes = mesNasc;
+}
+
+void Pessoa::getDiaNasc(int diaNasc) {
+    dia = diaNasc;
+}
+
+void Pessoa::setDataNasc() {
+    printf("\nData de Nascimento: %i/%i/%i\n:", dia, mes, ano);
+}
+
+int main() {
+
+   // Criando Objeto Einstein
+	Pessoa Einstein;
+	
+	printf("\n\n");
+	Einstein.getNome("Albert Einstein");
+	Einstein.getDiaNasc(14);
+	Einstein.getMesNasc(03);
+	Einstein.getAnoNasc(1879);
+	Einstein.setNome();
+	Einstein.setDataNasc();
+	Einstein.getIdade(1879);
+	Einstein.setIdade();
+	
+	// Criando Objeto Einstein
+	Pessoa Newton;
+	
+	printf("\n\n");
+	Newton.getNome("Isaac Newton");
+	Newton.getDiaNasc(04);
+	Newton.getMesNasc(01);
+	Newton.getAnoNasc(1643);
+	Newton.setNome();
+	Newton.setDataNasc();
+	Newton.getIdade(1643);
+	Newton.setIdade();
+	
+    return 0;	
+}

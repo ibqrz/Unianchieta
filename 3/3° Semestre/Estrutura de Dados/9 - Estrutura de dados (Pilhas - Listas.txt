@@ -1,0 +1,41 @@
+Estrutura de dados (Pilhas - Listas e Filas)
+
+1-) a) Lista encadeada dupla
+
+2-) A vantagem de utilizar um vetor quando é necessário inserir ou deletar dados no meio da estrutura.
+
+3-) Essa afirmação é verdadeira.
+
+4-) Podemos afirmar que estamos lendo o último elemento de uma lista quando este nó possui o valor “nulo” no campo que indica o endereço do próximo nó.
+
+5-) Inserção pelo topo e deleção do topo da pilha.
+
+6-) O primeiro elemento que entra e o primeiro que sai.
+
+7-) 
+
+8-)
+
+9-) Falso. LIFO descreve o conceito de uma pilha.
+
+10-) Todas as alternativas estão incorretas.
+
+11-) 12 | 15 | 11 | 50 | 10
+
+12-) b)	Alterar o endereço do nó anterior para apontar para o nó posterior ao nó eliminado.
+
+13-) c)	Fila é uma estrutura muito utilizada em computação. Nessa estrutura os acessos aos elementos que a compõem seguem uma regra definida. Na fila o primeiro elemento que entra é o ultimo que sai (FIFO – first in, first out) esta sigla é utilizada para descrever essa estratégia. 
+
+14-) d) A afirmativa II e a afirmativa III estão corretas. ??
+
+15-) ??? b) A afirmativa II está correta. ???
+
+16-) e) Todas as afirmativas estão corretas.
+
+17-) e) Todas as afirmativas estão corretas.
+
+18-) ?????
+
+19-) e) Todas as afirmativas estão corretas.
+
+20-) b) As afirmativas I e II estão corretas.

@@ -1,0 +1,12 @@
+Aula 20.02
+
+Visual Code 2022
+.NET MAUI
+
+-Ferramentas => Android => Gerenciador de Dispositivo Android 
+
+_Aplicativo .NET MAUI
+_Nome
+_8.0
+
+

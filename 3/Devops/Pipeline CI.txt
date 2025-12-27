@@ -1,0 +1,23 @@
+Pipeline CI
+
+O workflow de Integração Contínua (CI) utilizado foi configurado para ser executado de modo automático sempre que houver um 'push' para a branch 'dev' do repositório. O nome deste workflow é 'integration', e cada execução será identificada como 'Pipeline de CI' na interface do GitHub Actions.
+
+O workflow define um único job chamado 'build', nomeado como 'Build and analyze'. Este job será executado em um ambiente Ubuntu Linux fornecido pelo GitHub Actions ('ubuntu-latest'). Criado o ambiente será executada duas etapas: 
+
+- O checkout do código, onde é utilizada a action 'actions/checkout@v4' para fazer o download do código do repositório para o ambiente de execução. A opção 'fetch-depth: 0' garante que um clone completo do repositório, incluindo todo o histórico de commits, seja realizado. 
+
+- A análise de código com SonarQube, realiza a análise estática do código utilizando a action 'SonarSource/sonarqube-scan-action@v5'. 
+
+Para se comunicar com o servidor SonarQube, são definidas duas variáveis de ambiente:
+
+- SONAR_TOKEN: Contém o token de autenticação para o SonarQube;
+- SONAR_HOST_URL: Especifica o endereço do servidor SonarQube.
+
+A action do SonarQube é configurada com argumentos adicionais para especificar detalhes do projeto a serem analisados:
+
+-Dsonar.projectKey=aula-devops: Define uma chave única para identificar o projeto no SonarQube.
+-Dsonar.projectName=aula-devops: Define o nome do projeto que será exibido na interface do SonarQube.
+-Dsonar.projectVersion=1.0.0: Define a versão do projeto sendo analisado
+-Dsonar.sources=.: Indica que o diretório raiz do repositório (.) contém o código fonte a ser analisado.
+
+Em resumo, esta pipeline automatiza o processo de análise de código com o SonarQube sempre que um novo código é enviado para a branch dev. Isso permite identificar problemas de qualidade e segurança no código de forma contínua, fornecendo feedback rápido aos desenvolvedores e ajudando a manter um alto padrão de qualidade no projeto aula-devops. A configuração também demonstra boas práticas de segurança ao utilizar secrets do GitHub para informações sensíveis como tokens e URLs.

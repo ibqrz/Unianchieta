@@ -1,0 +1,7 @@
+Cosmovisão 
+
+Cosmovisão é um site que simula uma empresa fictícia, que conecta entusiastas e pesquisadores, com o viés de divulgação científica e exploração do universo.  
+
+A Pipeline CI automatiza o processo de análise de código com o SonarQube sempre que um novo código é enviado para a branch dev. Isso permite identificar problemas de qualidade e segurança no código de forma contínua, fornecendo feedback rápido aos desenvolvedores e ajudando a manter um alto padrão de qualidade no projeto aula-devops. A configuração também demonstra boas práticas de segurança ao utilizar secrets do GitHub para informações sensíveis como tokens e URLs.
+
+O processo de Continuous Deployment (CD) é acionado por pushes na branch "main" ou manualmente, executando as seguintes etapas: o código é obtido, uma imagem Docker da aplicação é construída e enviada para um registro, e essa imagem é implantada em um Azure Web App. Após a implantação, testes End-to-End (E2E) com Cypress são executados para verificar a funcionalidade da aplicação. O workflow utiliza secrets para gerenciar credenciais de forma segura e organiza as etapas em jobs dependentes para garantir a ordem correta de execução.

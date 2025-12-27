@@ -1,0 +1,94 @@
+Revisão BD NOSQL
+
+< SCHEMA e SCHEMALESS >
+
+- SCHEMA => banco de dados relacionais tradicionais: é necessário fazer a modelagem, normalização, refinamentos e construção física das tabelas de dados para depois ser feito  a inserção e manipulação de dados.
+
+- Os bancos de dados relacionais possuem um SCHEMA FORTE, onde é preciso respeitar uma série de regras para fazer a inserção e manipulação de dados, exemplo: tipo do dado, quantidade de caracteres, campos NULL ou NOT NULL.
+
+- Banco de Dados NOSQL (não relacionais): vários tipos não possuem SCHEMA FORTE ou SCHEMA RÍGIDO, ou seja, não sendo necessário criar primeiramente todo o aparato de estrutura para poder fazer a inserção e manipulação de dados. Isso possui vantagens e desvantagens. 
+
+- BD NOSQL trabalham em Cluster, que são grades quantidade de máquinas interligadas como se fossem uma única.
+
+- Para se fazer a propagação de toda estrutura rígida em todos os nós do cluster, pode demorar muito tempo, não sendo viável para estrutura em cluster.
+
+- BD NOSQL voltado à Documentos (exemplo: MongoBD) trabalham em modo SCHEMALESS.
+
+- BD SCHEMALESS ou SEM SCHEMA, não é preciso fazer toda a criação de tabelas primeiramente. 
+
+- o BD NOSQL permite fazer a inserção de dados sem essa estrutura, sendo necessário estruturar o tipo de dado suportado pelo BD NOSQL e fazer as devidas inserções/manipulações de dados.
+
+- Vantagens SCHEMALESS: flexibilidade, rapidez na inserção de dados, fácil adaptação na captura de dados em pouco tempo.
+
+- Desvantagens SCHEMALESS: dados dependentes da aplicação, pois a consistência deverá ser feita pelo front-end. A alta modificação de estruturas dos dados podem precisar de manutenção em menor tempo.
+
+
+< Principais Características de BD NOSQL >
+
+- Foram criados na era do Big Data, onde quantidade de dados na internet é muito grande.
+
+- Todos são projetados para se trabalhar em cluster.
+
+- Possuem escalonamento(escabilidade) horizontal em cluster distribuídos, utilizado para ganhar maior poder de processamento, melhorando operações de leitura e escrita (não é uma estrutura fácil de ser suportada).
+
+- Possuem um dialeto de consulta bem simples e fácil entendimento, muito diferente ao SQL tradicional. O resultado de consultas são simples, não sendo tão completos quanto ao SQL.
+
+- Grande parte dos BD NOSQL não possuem esquema rígido (tem relação ao cluster distribuído, a qual é melhor para se propagar os dados mais rapidamente).
+
+- Com o suporte a esquema flexível, grande parte dos diferentes tipos de BD NOSQL permitem armazenar dados com campos de diverso tipos de dados, incluindo tipos de dados vetoriais e bidimensionais.
+
+- Poucos BD NOSQL possuem operações de Junção (Join's), porém isso tem um custo muito caro ao ser suportado (comparado ao SQL tradicional, que trabalha dessa forma nativamente).
+
+- Os mecanismos de controle de concorrência de dados são bem mais permissivos quando comparados ao ACID (Atomicidade, Consistência, Isolamento, Durabilidade) dos BD Relacionais.
+
+- No ACID, o dado tem que ter a mesma versão para todos os nós do Cluster naquele instante de tempo. Já o BD NOSQL priorizam a escalabilidade (tradeoff), o que afeta diretamente a consistência dos dados. 
+
+- Utilizam abordagens eficientes para indexar dados, muitas vezes utilizado tecnologias main memory (cópia de dados na RAM para aumentar desempenho).
+
+- BD NOSQL são mais rústicos, tendo uma linguagem mais simples de consulta. Portanto são Developer Drive, gerando mais trabalho para os desenvolvedores de aplicação.
+
+- Ao invés do ACID (característica do BDR), utilizam o Teorema CAP (Consistência, Disponibilidade e Tolerância ao Particionamento), que é a base da arquitetura dos BD NOSQL.
+
+
+< TEOREMA CAP >
+- O teorema CAP diz que um sistema distribuído pode fornecer apenas duas de três características desejadas: consistência, disponibilidade e tolerância a partições.
+
+> Consistência
+Todos os clientes veem os mesmos dados ao mesmo tempo, independentemente do nó ao qual se conectam.
+
+> Disponibilidade
+Qualquer cliente que faça uma solicitação de dados recebe uma resposta, mesmo que um ou mais nós estejam inativos. 
+
+> Tolerância a participações
+Cluster deve continuar funcionando apesar de qualquer número de quebras de comunicação entre nós no sistema.
+
+
+< ACID >
+- ACID é uma sigla para as quatro principais características que definem uma transação: Atomicidade, Consistência, Isolamento e Durabilidade.
+
+> Atomicidade 
+Ou as instruções são todas executadas ou nenhuma é executada. Essa propriedade evita perda ou corrupção de dados, como quando a fonte de dados de streaming falha no meio do fluxo.
+
+> Consistência 
+Garante que as transações apenas modifiquem as tabelas de maneiras predefinidas e previsíveis. A consistência transacional mantém as tabelas consistentes em caso de corrupção de dados ou erros, evitando resultados de execução não intencionais.
+
+> Isolamento 
+Vários usuários podem ler e gravar na mesma tabela ao mesmo tempo, mas as transações são isoladas para que as simultâneas não interfiram ou afetem umas às outras. Na verdade, cada solicitação é tratada como se estivesse ocorrendo de forma independente, mesmo que ocorram simultaneamente.
+
+> Durabilidade
+Garante que as alterações de dados feitas por transações executadas com sucesso sejam preservadas, mesmo em caso de falha do sistema.
+
+< BASE >
+- Basically Available (CP): tolerância ao particionamento. Algumas partes do sistema continuam disponíveis após uma falha, mas não disponível por completo.
+
+- Soft-state: informações podem expirar(soft) ou seja, não tem garantia que a última versão retornada é a última versão atualizada, ao contrario de hard(consistido, armazenado). O sistema vai mudar o estado sem a intervenção do usuário devida a consistência eventual.
+
+-Eventually consistente (AP): eventualmente consistente, ou seja, no mesmo tempo, posso ter 2 valores diferentes do mesmo dado em uma determinada realização do tempo (será feito em modo assíncrono); Propagação assíncrona dentro de uma janela de consistência (consistancy window).
+
+
+< JSON >
+- Em computação, JSON, um acrônimo de JavaScript Object Notation, é um formato compacto, um modelo de transmissão de informações no formato texto, muito usado em web services
+
+- O JSON é um formato de troca de dados entre sistemas independente de linguagem de programação derivado do JavaScript.
+
+- Com um formato muito flexível, podemos fazer diversos tipos de inserções de dados, de que sejam respeitadas as normas JSON.

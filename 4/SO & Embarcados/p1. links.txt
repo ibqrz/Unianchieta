@@ -1,0 +1,32 @@
+p1. links:
+
+https://guialinux.uniriotec.br/sistemas-de-arquivos/
+
+https://www.freecodecamp.org/portuguese/news/o-que-e-o-sistema-de-arquivos-tipos-de-sistemas-de-arquivos-de-computador-e-como-funcionam-explicados-com-exemplos/
+
+https://tecnoblog.net/responde/qual-a-diferenca-entre-ntfs-fat32-e-exfat/#:~:text=O%20NTFS%2C%20por%20exemplo%2C%20%C3%A9,cada%20um%20tenha%20certas%20limita%C3%A7%C3%B5es.
+
+https://blog.grancursosonline.com.br/sistemas-de-arquivos-ntfs-fat12-fat16-fat32-ext2-ext3-ext4/
+
+https://www.storcenter.com.br/post/quais-sao-os-tipos-de-sistemas-de-arquivos
+
+https://phoenixnap.pt/gloss%C3%A1rio/ext4
+
+
+img: https://www.google.com/url?sa=i&url=https%3A%2F%2Fbr.easeus.com%2Fdiskmanager%2Fsistema-de-arquivo.html&psig=AOvVaw0LOEhxyDFpHipSl4VlKkki&ust=1758065314601000&source=images&cd=vfe&opi=89978449&ved=0CBUQjRxqFwoTCKC95uf1248DFQAAAAAdAAAAABAE
+
+--------------------------------------------------------
+|Sistema operacional  |	Sistema de arquivos suportados |
+|------------------------------------------------------|                     
+|Linux	 	      |	EXT3, EXT4, XFS, JFS           |
+|------------------------------------------------------|
+|MacOS		      |	HFS                            |
+|------------------------------------------------------|
+|Windows	      |	FAT, HPFS, NTFS                | 
+|------------------------------------------------------|
+|FreeBSD, OpenBSD     |	UFS                            |
+|------------------------------------------------------|
+| Sun Solaris	      |	UFS                            |
+|------------------------------------------------------|
+|IBM AIX	      |	JFS                            |
+--------------------------------------------------------

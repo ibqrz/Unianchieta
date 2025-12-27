@@ -1,0 +1,21 @@
+Atividade 1
+
+
+1. O kernel é a peça central de um sistema operacional. Ele funciona como uma ponte entre o hardware e o software, gerenciando os recursos do computador para que os programas possam funcionar corretamente. Sua principal função é permitir que aplicativos e processos acessem e utilizem o hardware de forma segura e eficiente.
+
+2. Gerenciamento de Processos: O kernel é responsável por decidir qual processo será executado pela CPU e por quanto tempo. Ele lida com a criação, agendamento e término dos processos, garantindo que vários programas possam rodar ao mesmo tempo (multitarefa) sem interferir uns nos outros.
+
+Gerenciamento de Memória: O kernel aloca e desaloca memória para os processos e protege a memória de um processo para que ele não possa corromper o espaço de memória de outro. Ele também gerencia a memória virtual, que permite que o sistema use o espaço do disco rígido como se fosse RAM adicional.
+
+Gerenciamento de Dispositivos: O kernel gerencia todos os dispositivos de hardware conectados ao computador, como discos rígidos, impressoras e teclado. Ele usa drivers de dispositivo para traduzir as solicitações de software em comandos que o hardware pode entender, criando uma camada de abstração que simplifica o desenvolvimento de aplicativos.
+
+3. Kernel Monolítico: Todos os serviços do sistema operacional (gerenciamento de processos, memória, dispositivos, etc.) são executados em um único grande bloco de código no mesmo espaço de memória. Isso permite uma comunicação mais rápida e eficiente entre os serviços, mas um erro em uma parte do código pode derrubar o sistema inteiro. Exemplo: Linux.
+
+Microkernel: O kernel monolítico é desmembrado e apenas as funções mais essenciais são mantidas no kernel. Os outros serviços (como drivers de dispositivo e sistemas de arquivos) são executados em espaços de memória separados, como processos de usuário. Isso torna o sistema mais estável (um erro em um serviço não afeta o kernel), mas a comunicação entre os serviços é mais lenta. Exemplo: GNU Mach.
+
+4. Linux: O sistema operacional Linux usa um kernel monolítico.
+
+macOS: O macOS (e seu predecessor, o OS X) usa um kernel híbrido, que combina elementos dos kernels monolíticos e microkernels. Ele incorpora a maioria dos drivers de dispositivo no kernel para um desempenho mais rápido, mas mantém alguns serviços importantes fora para maior estabilidade.
+
+5. Versão 24H2 (Compilação do Sistema Operacional 26100.4351)
+Comandos: 'Windows + R' e 'winver' 

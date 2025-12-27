@@ -1,0 +1,49 @@
+Calculo I | | Formulário 
+
+- Derivadas 
+
+1) Sabendo que dentre as regras de derivação da potencia pode ser aplicada a funções como y = 2√x + 3 . Qual o resultado da derivada em x = 1?
+ y = 2√x + 3 = 2 * x ^(1/2) => y' = 2 * (1/2) * x^(1/2 - 1) + 0
+ y' = 2 * (1/2) * x^(-1/2) 
+ y' = (2/2) * x^(-1/2)
+ y' = 1 * x^(-1/2)
+ y' = x^(-1/2) = 1/x^(1/2) = 1/√x 
+ y' = 1/√1 = 1/1 = 1
+
+Resposta: 1.
+
+2) Sabendo que dentre as regras de derivação a regra para funções exponenciais com base de Euler é a própria função. A função f(z) = e^z + 10, em z = 3, tem qual resultado aproximadamente? Escolha uma: 
+ f(z) = e^z + 10 => f(z)' = e^z + 0
+ f(z)' = e^z
+ f(3)' = e^3 ≊ 2,718^3
+ f(3)' ≊ 20,085
+
+Resposta: 20.
+
+3) A função ln(x) nada mais é que o logaritmo de x na base e, onde e é o número de Euler. Sabendo disso, dentre as regras de derivação a regra para funções logarítmicas do tipo f(k) = ln(k) + 5k, em k = 1, tem qual resultado? Escolha uma: 
+ f(k) = In(k) + 5k => f(k)' = In(k) + 5 * k^(1-1) = In(k) + 5 * k^0
+ f(k)' = In(k) + 5 * 1 = In(k) + 5 = 1/k + 5
+ f(1)' = 1/1 + 5 = 1 + 5
+ f(1)' = 6
+
+Resposta: 6.
+
+4) A função trigonométrica pode ser do tipo cossenóide. Sabendo disso, dentre as regras de derivação a regra para funções do tipo f(x) = cosx + π, em x = 𝜋/2, tem qual resultado? Escolha uma:
+OBS: 
+> a derivada de cosx é = -sen(x);
+> sen(𝜋/2) = 1, logo -sen(𝜋/2) = -1.
+
+ f(x) = cosx + 𝜋 => f(x)' = -sen(x) + 0
+ f(𝜋/2)' = -sen(𝜋/2) = -1
+  
+Resposta: -1.
+
+5) A função trigonométrica pode ser do tipo senóide. Sabendo disso, dentre as regras de derivação a regra para funções do tipo f(x) = senx + e, em x = π, tem qual resultado? Escolha uma. 
+OBS:
+> a derivada de senx é = cos(x); 
+> cos(𝜋) = -1.
+
+ f(x) = senx + e => f(x)' = cos(x) + 0
+ f(𝜋)' = cos(𝜋) = -1
+
+Resposta: -1.

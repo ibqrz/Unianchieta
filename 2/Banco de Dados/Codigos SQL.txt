@@ -1,0 +1,59 @@
+Selecionando alguns campos: SELECT <lista_de_colunas> FROM <nome_tabela>
+
+Selecionando todos os campos : SELECT * FROM <nome_tabela>
+
+Usando condição : SELECT <lista_de_colunas> FROM <nome_tabela> WHERE
+<condição_de_seleção>
+Operadores relacionais : >, < , >=, <=, =, <>
+
+Usando operadores lógicos : AND conjunção / OR disjunção / NOT negação
+
+Usando Between para pegar intervalo de valores ou intervalo de datas :
+WHERE <nome_coluna> BETWEEN <valor1> AND <valor2>
+WHERE <nome_coluna> NOT BETWEEN <valor1> AND <valor2>
+
+Usando Like para trabalhar com strings
+WHERE <nome_coluna> LIKE <valor> / WHERE <nome_coluna> NOT LIKE <valor>
+%termo – termina com termo / termo% – começa com termo / %termo% – contém termo
+
+Usando IN para filtrar dados de uma lista de valores ou strings
+WHERE <nome_coluna> IN (<lista_de_valores>) / WHERE <nome_coluna> NOT IN
+(<lista_de_valores>)
+
+Usando Is NULL no filtro para filtrar valores com conteúdo NULO
+WHERE <nome_coluna> IS NULL
+WHERE <nome_coluna> IS NOT NULL
+
+Usando Order By para ordenar consulta por ordem ascendente ou descendente
+SELECT <lista_de_colunas> FROM <nome_tabela> WHERE <condição_de_seleção>
+ORDER BY {<nome_coluna>|<num_col> [ASC|DESC]}
+
+MAX(<nome_coluna>) – Maior Valor / MIN(<nome_coluna>) – Menor Valor
+
+SUM(<nome_coluna>) – Somatória de Valores
+
+AVG(<nome_coluna>) – Média de Valores
+
+COUNT(<nome_coluna>) ou COUNT(*) – Contagem de Valores
+
+GROUP BY(<nome_coluna>) – Agrupar Valores
+
+HAVING – Filtrando registros usando agregadores
+
+75. Mostre uma lista de países em que a empresa
+possui clientes e o valor médio de limite de crédito
+de cada país
+ordenado o resultado pelo valor do limite de crédito.
+Mostre somente os países
+com limite de crédito maior que 0
+(zero)
+select pais, count(*) as qtde,
+avg(limite_credito) as mediacredito
+from clientes group by pais
+having avg(limite_credito)>=0
+76. Mostre uma lista de países em que a empresa possui
+clientes e o número de clientes em cada um, mostrando
+somente países com número de clientes maior que 10
+select pais, count(*) as qtde
+from clientes group by pais
+having count(*)>10

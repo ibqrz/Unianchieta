@@ -1,0 +1,69 @@
+Calculo I - Formulário 3
+
+1-) A regra da cadeia é usada para funções do tipo composta. Sendo assim, a derivada da função y = √(3x-6), no ponto y = 5 é: 
+
+y = √(3x-6)
+5 = √(3x-6)
+5^2 = √(3x-6)^2
+25 = 3x - 6
+3x = 25 + 6
+x = 31/3
+
+------------------------
+
+y = √(3x-6) = (3x-6)^1/2
+
+------------------------
+
+f(u) = u^1/2 => f'(u) = 1/2u^1/2-1 = 1/2u^(-1/2)
+g(x) = 3x - 6 => g'(x) = 3 * 1 * x^1-1 = 3 * x^0 = 3
+
+------------------------
+
+dy/dx = f'(g(x)) * g'(x)
+dy/dx = 1/2 * (3x - 6)^(-1/2) * 3
+dy/dx = 1 * 3 / 2 * (3x - 6)^1/2
+dy/dx = 3 / 2 √(3x - 6)
+dy/dx = 3 / 2 √(3(31/3) - 6)
+dy/dx = 3 / 2 √(31 - 6)
+dy/dx = 3 / 2 √25
+dy/dx = 3 / 2 * 5
+dy/dx = 3 / 10
+
+Resposta: 3/10.
+
+
+2-) Se a função é do tipo f(g(x)) então é do tipo composta. Qual é a derivada da função y = sen(sen(x)) em x = π ? Escolha uma. 
+
+x = π
+y = sen(sen(x))
+
+-----------------------
+
+f(u) = sen(u) => f'(u) = cos(u)
+g(x) = sen(x) => g'(x) = cos(x)
+
+-----------------------
+
+dy/dx = f'(g(x)) * g(x)
+dy/dx = cos(sen(x)) * cos(x)
+dy/dx = cos(sen(π)) * cos(π)
+dy/dx = cos(0) * (-1)
+dy/dx = 1 * (-1)
+dy/dx = -1
+
+-----------------------
+
+OBS: sen(π) = 0; 
+     cos(π) = -1;
+     cos(0) = 1.
+
+
+Resposta: -1.
+
+3-) O resultado da derivada da função y = 1 / ³√(x+3) em x = 5 é: Escolha uma:
+
+
+4-) A função composta é do tipo f(g(x)), onde g(x) é uma função interna a f(x). Sabendo disso, qual a função interna de e^x^2+4x+2? Escolha uma: 
+
+5-) Sabendo que a função y = In(x^2 + 1) é uma função do tipo logaritmica, então sua derivada no ponto x = 1 é: Escolha uma.  

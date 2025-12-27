@@ -1,0 +1,36 @@
+programa {
+  inclua biblioteca Util --> aleatorio
+  
+  funcao inicio() {
+    inteiro menu, tabuleiro[5][5], i = 0, j = 0, bombaCol, bombaLin 
+
+    enquanto(menu != 9){
+      escreva("/////////////////////\n")
+      escreva("..::CAMPO MINADO::..\n")
+      escreva("1. Iniciar jogo 5x5\n")
+      escreva("2. Iniciar jogo 10x10\n")
+      escreva("3. Exibir regras\n")
+      escreva("4. Instruções para jogar\n")
+      escreva("9. Sair\n")
+      leia(menu)
+    
+
+      se(menu == 1){
+        limpa()
+        bombaCol = aleatorio.sorteia(0, 5)
+        bombaLin = aleatorio.sorteia(0, 5)
+        escreva("\n")
+        escreva("\t")
+        para(i = 0; i < 5; i++){
+          escreva(i+1, "\t")
+        }
+        escreva("\n")
+        para(j = 0; j < 5; j++){
+          escreva(j+1, " ■ ■ ■ ■ ■\n")
+        }
+        escreva("\n")
+      }
+    "□"
+    }
+  }
+}

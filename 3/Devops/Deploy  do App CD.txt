@@ -1,0 +1,18 @@
+Já o workflow de Entrega Contínua (CD) tem como ponto de início o 'push' de código para a branch 'main' do repositório. Ele recebe o nome de 'continuous deployement', e sua execução tem a identificação de 'Deploy do App'.
+
+A primeira coisa que acontece é a etapa de 'deploy'. Nessa etapa, o GitHub pega o código mais recente, faz login no Docker Hub, constrói uma imagem Docker da aplicação, e envia essa imagem para o Docker Hub.
+
+As credenciais de login do Docker Hub são adicionadas em secrets do GitHub:
+
+- username: ${{ secrets.DOCKER_USER }} -> Obtém o nome de usuário do Docker Hub.
+- password: ${{ secrets.DOCKER_PASSWORD }} -> Obtém a senha do Docker Hub.
+
+Depois, na imagem é a implantada um serviço chamado 'Azure Web App', que é onde a aplicação fica rodando na internet. 
+
+Para configurar o deploy no Azure:
+
+- app-name: ibqrz-devops-ci-2402805 -> Nome do Azure Web App.
+- publish-profile: ${{ secrets.PUBLISH_PROFILE }} -> Perfil de publicação do Azure Web App.
+
+Assim que a aplicação é atualizada e o 'deploy' é realizado com sucesso, o site passa para a etapa de testes 'e2e-testing'. Aqui, é feito o chekout de código, a configuração do Node.js, a instalação as ferramentas de teste (Cypress), e então são executados os testes de ponta a ponta, simulando como um usuário real interagiria com a aplicação, garantindo que tudo está funcionando corretamente.
+

@@ -1,0 +1,18 @@
+Aula 04 - 27.02
+
+Anotações: 
+
+_Links: 
+
+GRID LAYOUT
+https://www.youtube.com/watch?v=zwvsc6RT4pI
+
+INTERFACE DE USUARIO
+https://learn.microsoft.com/pt-br/dotnet/maui/user-interface/controls/?view=net-
+maui-8.0 
+(Controles => ContentPage => Layouts/Eventos/Métodos)
+
+Pasta (Pen drive):
+
+Desenv. Mob => AppCalDescFac
+
