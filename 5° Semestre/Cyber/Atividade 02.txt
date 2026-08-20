@@ -1,0 +1,50 @@
+C:\Users\isabe\john-1.9.0-jumbo-1-win64\run>.\john.exe --format=raw-md5 alvos.txt
+Using default input encoding: UTF-8
+Loaded 5 password hashes with no different salts (Raw-MD5 [MD5 256/256 AVX2 8x3])
+Warning: no OpenMP support for this hash type, consider --fork=12
+Proceeding with single, rules:Single
+Press 'q' or Ctrl-C to abort, almost any other key for status
+Almost done: Processing the remaining buffered candidate passwords, if any.
+Proceeding with wordlist:./password.lst, rules:Wordlist
+naruto1          (?)
+Proceeding with incremental:ASCII
+cosmin           (?)
+soccer11         (?)
+daniella         (?)
+
+
+
+C:\Users\isabe\john-1.9.0-jumbo-1-win64\run>.\john.exe --show --format=raw-md5 alvos.txt
+?:daniella
+?:cosmin
+?:soccer11
+?:naruto1
+
+4 password hashes cracked, 1 left
+
+C:\Users\isabe\john-1.9.0-jumbo-1-win64\run>.\john.exe --format=raw-md5 --wordlist=rockyou.txt alvos.txt
+Using default input encoding: UTF-8
+Loaded 5 password hashes with no different salts (Raw-MD5 [MD5 256/256 AVX2 8x3])
+Remaining 1 password hash
+Warning: no OpenMP support for this hash type, consider --fork=12
+Press 'q' or Ctrl-C to abort, almost any other key for status
+hannahmontana    (?)
+1g 0:00:00:00 DONE (2026-03-21 13:04) 111.1g/s 298666p/s 298666c/s 298666C/s skyblue..nugget
+Use the "--show --format=Raw-MD5" options to display all of the cracked passwords reliably
+Session completed
+
+C:\Users\isabe\john-1.9.0-jumbo-1-win64\run>.\john.exe --show --format=raw-md5 alvos.txt
+?:daniella
+?:cosmin
+?:soccer11
+?:naruto1
+?:hannahmontana
+
+5 password hashes cracked, 0 left
+
+C:\Users\isabe\john-1.9.0-jumbo-1-win64\run>type john.pot
+$dynamic_0$087b4fb4e9d5bfd342c10b24cdef598a:naruto1
+$dynamic_0$c296255d490b1a4889b376e08e37e51f:cosmin
+$dynamic_0$452f7d1a0a7e9bfc0257753844b48920:soccer11
+$dynamic_0$8cfd908f431292099d78c0eed0ff589e:daniella
+$dynamic_0$2d99d4ce24c7a9f10c71586f6bee8f87:hannahmontana
